@@ -43,10 +43,11 @@ Main tracked entry points for paper-scale or benchmark-scale runs:
 
 - `figures/intuition.pdf`
 - `figures/intuition.png`
-- `figures/main_process.pdf`
+- `figures/main_process.pdf` (selectable vector text)
+- `figures/main_process.svg` (selectable vector text)
 - `figures/main_process.png`
 
-The final main figures are image-generated artwork, with matching PDF exports. The original plotting scripts are retained as editable sources for earlier designs and analytic plots.
+The final figures preserve the image-generated artwork. The main-process PDF and SVG replace all visible labels with selectable vector text; `figures/vector_text/` contains the source, fonts, measured text regions, and reproduction script. The original plotting scripts are retained as editable sources for earlier designs and analytic plots.
 
 `figures/make_long_horizon.py` contains placeholder curve data, as documented in its original source. Replace that data with the authenticated analysis table before using its output as an experimental result.
 

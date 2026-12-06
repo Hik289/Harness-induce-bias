@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "0",
+    "text": "Fixed LLM · schema · decoding · seed",
+    "box": [
+      42,
+      22,
+      485,
+      50
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "1",
+    "text": "Fixed task &",
+    "box": [
+      44,
+      131,
+      193,
+      161
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "2",
+    "text": "environment",
+    "box": [
+      36,
+      160,
+      197,
+      184
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "3",
+    "text": "Task specification",
+    "box": [
+      38,
+      315,
+      192,
+      343
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "4",
+    "text": "Available tools",
+    "box": [
+      39,
+      342,
+      169,
+      361
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "5",
+    "text": "Environment state",
+    "box": [
+      40,
+      369,
+      201,
+      388
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "6",
+    "text": "Evaluation criteria",
+    "box": [
+      39,
+      396,
+      198,
+      415
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "7",
+    "text": "Choose one harness",
+    "box": [
+      244,
+      134,
+      471,
+      156
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "8",
+    "text": "Raw reference",
+    "box": [
+      271,
+      216,
+      394,
+      235
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "9",
+    "text": "Structured",
+    "box": [
+      270,
+      246,
+      360,
+      265
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "10",
+    "text": "Risk-gated",
+    "box": [
+      271,
+      276,
+      360,
+      299
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "11",
+    "text": "Repair-heavy",
+    "box": [
+      271,
+      306,
+      382,
+      330
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "12",
+    "text": "Verification-selective",
+    "box": [
+      270,
+      337,
+      444,
+      355
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "13",
+    "text": "Cost-aware",
+    "box": [
+      270,
+      369,
+      368,
+      386
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "14",
+    "text": "One harness per run",
+    "box": [
+      271,
+      405,
+      452,
+      428
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "15",
+    "text": "BIWM evidence preparation",
+    "box": [
+      75,
+      506,
+      487,
+      540
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "16",
+    "text": "Canonicalise",
+    "box": [
+      92,
+      644,
+      217,
+      664
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "17",
+    "text": "Shared schema",
+    "box": [
+      90,
+      695,
+      223,
+      714
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "18",
+    "text": "Repeat with another harness",
+    "box": [
+      920,
+      22,
+      1264,
+      52
+    ],
+    "weight": 800,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "19",
+    "text": "Recursive forecast",
+    "box": [
+      948,
+      85,
+      1217,
+      112
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "20",
+    "text": "Visible record",
+    "box": [
+      517,
+      137,
+      673,
+      160
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "21",
+    "text": "Recorded",
+    "box": [
+      847,
+      136,
+      931,
+      156
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "22",
+    "text": "context",
+    "box": [
+      847,
+      163,
+      915,
+      180
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "23",
+    "text": "No",
+    "box": [
+      1081,
+      146,
+      1107,
+      164
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "24",
+    "text": "Collect",
+    "box": [
+      1438,
+      136,
+      1523,
+      166
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "25",
+    "text": "report views",
+    "box": [
+      1405,
+      163,
+      1559,
+      193
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "26",
+    "text": "Measure divergence",
+    "box": [
+      1596,
+      137,
+      1825,
+      165
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "27",
+    "text": "Original",
+    "box": [
+      689,
+      172,
+      753,
+      202
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "28",
+    "text": "record",
+    "box": [
+      694,
+      197,
+      745,
+      216
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "29",
+    "text": "Yes",
+    "box": [
+      1225,
+      230,
+      1256,
+      248
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "30-D",
+    "text": "D",
+    "box": [
+      1619,
+      194,
+      1648,
+      220
+    ],
+    "font": "mathbolditalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "30-arrival",
+    "text": "arrival",
+    "box": [
+      1646,
+      203,
+      1705,
+      221
+    ],
+    "font": "mathitalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "31",
+    "text": "Constraints & actions",
+    "box": [
+      1622,
+      231,
+      1803,
+      249
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "32",
+    "text": "Initialise",
+    "box": [
+      794,
+      250,
+      860,
+      269
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "33-b",
+    "text": "b",
+    "box": [
+      811,
+      277,
+      826,
+      300
+    ],
+    "font": "mathbolditalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "33-0",
+    "text": "0",
+    "box": [
+      826,
+      289,
+      835,
+      304
+    ],
+    "font": "mathitalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "34",
+    "text": "Query",
+    "box": [
+      955,
+      243,
+      1014,
+      269
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "35",
+    "text": "fixed LLM",
+    "box": [
+      952,
+      266,
+      1025,
+      284
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "36",
+    "text": "Context + latest report",
+    "box": [
+      889,
+      307,
+      1033,
+      325
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "37",
+    "text": "K steps",
+    "box": [
+      1151,
+      249,
+      1209,
+      273
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "38",
+    "text": "complete?",
+    "box": [
+      1141,
+      269,
+      1217,
+      293
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "39",
+    "text": "Observations",
+    "box": [
+      524,
+      290,
+      635,
+      308
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "40",
+    "text": "Action status",
+    "box": [
+      523,
+      317,
+      635,
+      336
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "41",
+    "text": "Verification & repair",
+    "box": [
+      522,
+      347,
+      674,
+      370
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "42",
+    "text": "Store",
+    "box": [
+      1063,
+      273,
+      1107,
+      295
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "43-b",
+    "text": "b",
+    "box": [
+      1063,
+      298,
+      1076,
+      318
+    ],
+    "font": "mathbolditalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "43-t+1",
+    "text": "t+1",
+    "box": [
+      1076,
+      309,
+      1099,
+      321
+    ],
+    "font": "mathitalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "44",
+    "text": "Trajectory",
+    "box": [
+      1263,
+      257,
+      1350,
+      287
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "45-b0",
+    "text": "b",
+    "box": [
+      1269,
+      285,
+      1282,
+      306
+    ],
+    "font": "mathbolditalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "45-0",
+    "text": "0",
+    "box": [
+      1282,
+      296,
+      1291,
+      310
+    ],
+    "font": "mathitalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "45-ellipsis",
+    "text": ",··,",
+    "box": [
+      1294,
+      303,
+      1321,
+      310
+    ],
+    "font": "mathregular",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "45-bK",
+    "text": "b",
+    "box": [
+      1327,
+      285,
+      1340,
+      306
+    ],
+    "font": "mathbolditalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "45-K",
+    "text": "K",
+    "box": [
+      1340,
+      298,
+      1351,
+      311
+    ],
+    "font": "mathitalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "46-open",
+    "text": "{",
+    "box": [
+      843,
+      357,
+      851,
+      387
+    ],
+    "font": "mathregular",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "46-progress",
+    "text": "progress",
+    "box": [
+      864,
+      365,
+      943,
+      385
+    ],
+    "font": "sans",
+    "weight": 500,
+    "color": "#000000"
+  },
+  {
+    "id": "46-dot1",
+    "text": "·",
+    "box": [
+      956,
+      369,
+      960,
+      373
+    ],
+    "font": "sans",
+    "weight": 700,
+    "color": "#000000"
+  },
+  {
+    "id": "46-risk",
+    "text": "risk",
+    "box": [
+      974,
+      359,
+      1006,
+      380
+    ],
+    "font": "sans",
+    "weight": 500,
+    "color": "#000000"
+  },
+  {
+    "id": "46-dot2",
+    "text": "·",
+    "box": [
+      1017,
+      369,
+      1021,
+      373
+    ],
+    "font": "sans",
+    "weight": 600,
+    "color": "#000000"
+  },
+  {
+    "id": "46-P",
+    "text": "P",
+    "box": [
+      1033,
+      359,
+      1058,
+      384
+    ],
+    "font": "mathbolditalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "46-success",
+    "text": "success",
+    "box": [
+      1051,
+      374,
+      1107,
+      385
+    ],
+    "font": "sans",
+    "weight": 600,
+    "color": "#000000"
+  },
+  {
+    "id": "46-dot3",
+    "text": "·",
+    "box": [
+      1123,
+      370,
+      1127,
+      374
+    ],
+    "font": "sans",
+    "weight": 400,
+    "color": "#000000"
+  },
+  {
+    "id": "46-failure",
+    "text": "failure_mode",
+    "box": [
+      1140,
+      359,
+      1271,
+      383
+    ],
+    "font": "sans",
+    "weight": 500,
+    "color": "#000000"
+  },
+  {
+    "id": "46-close",
+    "text": "}",
+    "box": [
+      1279,
+      357,
+      1288,
+      386
+    ],
+    "font": "mathregular",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "47",
+    "text": "Imagined updates · no new live actions",
+    "box": [
+      888,
+      400,
+      1228,
+      424
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "48",
+    "text": "Per-step reports",
+    "box": [
+      1416,
+      327,
+      1554,
+      354
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "49",
+    "text": "Final report",
+    "box": [
+      1416,
+      353,
+      1516,
+      377
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "50",
+    "text": "Metadata",
+    "box": [
+      1416,
+      380,
+      1499,
+      399
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "51-D",
+    "text": "D",
+    "box": [
+      1620,
+      283,
+      1650,
+      310
+    ],
+    "font": "mathbolditalic",
+    "weight": 0,
+    "color": "#000000"
+  },
+  {
+    "id": "51-growth",
+    "text": "growth",
+    "box": [
+      1645,
+      290,
+      1707,
+      314
+    ],
+    "font": "sans",
+    "weight": 500,
+    "color": "#000000"
+  },
+  {
+    "id": "52",
+    "text": "State · failure mode ·",
+    "box": [
+      1622,
+      322,
+      1808,
+      341
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "53",
+    "text": "numeric forecasts",
+    "box": [
+      1621,
+      349,
+      1782,
+      369
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "54",
+    "text": "Instrumented record",
+    "box": [
+      965,
+      465,
+      1155,
+      484
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "55",
+    "text": "Optional · where applicable · no training",
+    "box": [
+      543,
+      509,
+      938,
+      534
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "56-800",
+    "text": "BIWM alignment",
+    "box": [
+      1232,
+      506,
+      1480,
+      538
+    ],
+    "weight": 800,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "56-600",
+    "text": "Optional · no training",
+    "box": [
+      1530,
+      509,
+      1742,
+      534
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "57",
+    "text": "Log blocked",
+    "box": [
+      307,
+      632,
+      427,
+      660
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "58",
+    "text": "branches",
+    "box": [
+      321,
+      653,
+      412,
+      676
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "59",
+    "text": "Unroll repairs",
+    "box": [
+      526,
+      645,
+      660,
+      670
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "60",
+    "text": "Blocked-action logs",
+    "box": [
+      283,
+      696,
+      451,
+      719
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "61",
+    "text": "Repair-unrolled traces",
+    "box": [
+      500,
+      696,
+      690,
+      720
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "62",
+    "text": "Evidence exposure may increase divergence",
+    "box": [
+      356,
+      735,
+      804,
+      761
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#ff0000"
+  },
+  {
+    "id": "63",
+    "text": "Annotate",
+    "box": [
+      769,
+      631,
+      865,
+      650
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "64",
+    "text": "verification",
+    "box": [
+      761,
+      655,
+      875,
+      675
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "65",
+    "text": "Verification masks",
+    "box": [
+      735,
+      696,
+      902,
+      715
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "66",
+    "text": "Add shadow",
+    "box": [
+      982,
+      632,
+      1102,
+      658
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "67",
+    "text": "evidence",
+    "box": [
+      998,
+      656,
+      1085,
+      676
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "68",
+    "text": "Shadow execution",
+    "box": [
+      960,
+      696,
+      1122,
+      715
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "69",
+    "text": "Align report views",
+    "box": [
+      1298,
+      641,
+      1483,
+      667
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "70",
+    "text": "Vote categories · average numbers ·",
+    "box": [
+      1252,
+      665,
+      1530,
+      692
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "71",
+    "text": "retain disagreement",
+    "box": [
+      1318,
+      688,
+      1474,
+      714
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "72",
+    "text": "Aligned report",
+    "box": [
+      1616,
+      641,
+      1764,
+      667
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "73",
+    "text": "May reduce view dependence",
+    "box": [
+      1579,
+      685,
+      1802,
+      708
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "74",
+    "text": "Blue: diagnostic flow",
+    "box": [
+      1340,
+      750,
+      1514,
+      773
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "75",
+    "text": "Green: BIWM intervention",
+    "box": [
+      1339,
+      770,
+      1559,
+      793
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#000000"
+  },
+  {
+    "id": "76",
+    "text": "Dashed: repeat with another harness",
+    "box": [
+      1340,
+      799,
+      1644,
+      822
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000000"
+  }
+]

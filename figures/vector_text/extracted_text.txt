@@ -1,0 +1,78 @@
+Fixed LLM · schema · decoding · seed
+Fixed task &
+environment
+Task specification
+Available tools
+Environment state
+Evaluation criteria
+Choose one harness
+Raw reference
+Structured
+Risk-gated
+Repair-heavy
+Verification-selective
+Cost-aware
+One harness per run
+BIWM evidence preparation
+Canonicalise
+Shared schema
+Repeat with another harness
+Recursive forecast
+Visible record
+Recorded
+context
+No
+Collect
+report views
+Measure divergence
+Original
+record
+Yes
+Darrival
+Constraints & actions
+Initialise
+b0
+Query
+fixed LLM
+Context + latest report
+K steps
+complete?
+Observations
+Action status
+Verification & repair
+Store
+bt+1
+Trajectory
+b0,··, bK
+{ progress · risk · Psuccess · failure_mode}
+Imagined updates · no new live actions
+Per-step reports
+Final report
+Metadata
+Dgrowth
+State · failure mode ·
+numeric forecasts
+Instrumented record
+Optional · where applicable · no training
+BIWM alignment
+Optional · no training
+Log blocked
+branches
+Unroll repairs
+Blocked-action logs
+Repair-unrolled traces
+Evidence exposure may increase divergence
+Annotate
+verification
+Verification masks
+Add shadow
+evidence
+Shadow execution
+Align report views
+Vote categories · average numbers ·
+retain disagreement
+Aligned report
+May reduce view dependence
+Blue: diagnostic flow
+Green: BIWM intervention
+Dashed: repeat with another harness

@@ -42,7 +42,9 @@ Download: [PNG](figures/intuition.png) · [PDF](figures/intuition.pdf)
 
 The fixed LLM recursively forecasts reports from a harness-visible record. BIWM evidence preparation exposes missing evidence, while cross-view alignment aggregates the resulting reports.
 
-Download: [PNG](figures/main_process.png) · [PDF](figures/main_process.pdf)
+Download: [SVG — selectable text](figures/main_process.svg) · [PDF — selectable text](figures/main_process.pdf) · [PNG](figures/main_process.png)
+
+The PDF and SVG use selectable vector text; the PNG above is a compatibility preview. The original artwork and layout are preserved.
 
 ## Key Contributions
 

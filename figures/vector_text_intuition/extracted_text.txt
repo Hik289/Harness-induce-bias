@@ -1,0 +1,13 @@
+Same task · Same LLM
+Only the interface changes
+Raw reference
+Risk-gated
+Same LLM
+Knife & fork
+Direct evidence
+Belief
+The steak tastes good.
+Risk-gated chopsticks
+Policy-violation signal
+Belief
+The steak tastes bad.

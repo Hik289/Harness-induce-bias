@@ -1,0 +1,159 @@
+{
+  "source_dimensions": [
+    1930,
+    815
+  ],
+  "visible_text_runs": 13,
+  "native_pdf_fonts": 5,
+  "text_mask_pixels": 102973,
+  "unchanged_artwork_pixels": 1469977,
+  "artwork_pixels_outside_text_mask_changed": 0,
+  "all_text_runs_extractable": true,
+  "final_render_pixels_outside_text_regions_changed": 0,
+  "final_render_nontext_pixels_verified": 1354529,
+  "labels": [
+    {
+      "id": "0",
+      "text": "Same task · Same LLM",
+      "box": [
+        677,
+        23,
+        1235,
+        68
+      ],
+      "font": "sans800"
+    },
+    {
+      "id": "1",
+      "text": "Only the interface changes",
+      "box": [
+        737,
+        80,
+        1178,
+        116
+      ],
+      "font": "sans400"
+    },
+    {
+      "id": "2",
+      "text": "Raw reference",
+      "box": [
+        102,
+        164,
+        452,
+        209
+      ],
+      "font": "sans800"
+    },
+    {
+      "id": "3",
+      "text": "Risk-gated",
+      "box": [
+        1203,
+        165,
+        1469,
+        219
+      ],
+      "font": "sans700"
+    },
+    {
+      "id": "4",
+      "text": "Same LLM",
+      "box": [
+        879,
+        421,
+        1053,
+        450
+      ],
+      "font": "sans800"
+    },
+    {
+      "id": "5",
+      "text": "Knife & fork",
+      "box": [
+        350,
+        480,
+        529,
+        506
+      ],
+      "font": "sans600"
+    },
+    {
+      "id": "6",
+      "text": "Direct evidence",
+      "box": [
+        338,
+        565,
+        563,
+        591
+      ],
+      "font": "sans500"
+    },
+    {
+      "id": "7",
+      "text": "Belief",
+      "box": [
+        377,
+        642,
+        486,
+        677
+      ],
+      "font": "sans800"
+    },
+    {
+      "id": "8",
+      "text": "The steak tastes good.",
+      "box": [
+        232,
+        716,
+        628,
+        757
+      ],
+      "font": "sans500"
+    },
+    {
+      "id": "9",
+      "text": "Risk-gated chopsticks",
+      "box": [
+        1342,
+        480,
+        1662,
+        513
+      ],
+      "font": "sans500"
+    },
+    {
+      "id": "10",
+      "text": "Policy-violation signal",
+      "box": [
+        1352,
+        566,
+        1662,
+        599
+      ],
+      "font": "sans600"
+    },
+    {
+      "id": "11",
+      "text": "Belief",
+      "box": [
+        1445,
+        643,
+        1554,
+        677
+      ],
+      "font": "sans800"
+    },
+    {
+      "id": "12",
+      "text": "The steak tastes bad.",
+      "box": [
+        1315,
+        716,
+        1686,
+        749
+      ],
+      "font": "sans500"
+    }
+  ]
+}

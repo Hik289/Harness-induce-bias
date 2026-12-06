@@ -32,7 +32,9 @@ This repository studies how the execution harness around a fixed LLM changes the
 
 The core phenomenon is simple: **same task + same LLM -> different harness -> different belief**. In the analogy above, the steak is unchanged, but the tool interface changes the agent's belief about its taste.
 
-Download: [PNG](figures/intuition.png) · [PDF](figures/intuition.pdf)
+Download: [SVG — selectable text](figures/intuition.svg) · [PDF — selectable text](figures/intuition.pdf) · [PNG](figures/intuition.png)
+
+The PDF and SVG use selectable vector text; the PNG above is a compatibility preview. The original artwork and layout are preserved.
 
 ## Method Overview
 

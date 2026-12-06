@@ -1,0 +1,171 @@
+[
+  {
+    "id": "0",
+    "text": "Same task · Same LLM",
+    "box": [
+      677,
+      23,
+      1235,
+      68
+    ],
+    "weight": 800,
+    "font": "sans",
+    "color": "#000548"
+  },
+  {
+    "id": "1",
+    "text": "Only the interface changes",
+    "box": [
+      737,
+      80,
+      1178,
+      116
+    ],
+    "weight": 400,
+    "font": "sans",
+    "color": "#004dcd"
+  },
+  {
+    "id": "2",
+    "text": "Raw reference",
+    "box": [
+      102,
+      164,
+      452,
+      209
+    ],
+    "weight": 800,
+    "font": "sans",
+    "color": "#000547"
+  },
+  {
+    "id": "3",
+    "text": "Risk-gated",
+    "box": [
+      1203,
+      165,
+      1469,
+      219
+    ],
+    "weight": 700,
+    "font": "sans",
+    "color": "#000745"
+  },
+  {
+    "id": "4",
+    "text": "Same LLM",
+    "box": [
+      879,
+      421,
+      1053,
+      450
+    ],
+    "weight": 800,
+    "font": "sans",
+    "color": "#000248"
+  },
+  {
+    "id": "5",
+    "text": "Knife & fork",
+    "box": [
+      350,
+      480,
+      529,
+      506
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#00024c"
+  },
+  {
+    "id": "6",
+    "text": "Direct evidence",
+    "box": [
+      338,
+      565,
+      563,
+      591
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#00004f"
+  },
+  {
+    "id": "7",
+    "text": "Belief",
+    "box": [
+      377,
+      642,
+      486,
+      677
+    ],
+    "weight": 800,
+    "font": "sans",
+    "color": "#000245"
+  },
+  {
+    "id": "8",
+    "text": "The steak tastes good.",
+    "box": [
+      232,
+      716,
+      628,
+      757
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000149"
+  },
+  {
+    "id": "9",
+    "text": "Risk-gated chopsticks",
+    "box": [
+      1342,
+      480,
+      1662,
+      513
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000346"
+  },
+  {
+    "id": "10",
+    "text": "Policy-violation signal",
+    "box": [
+      1352,
+      566,
+      1662,
+      599
+    ],
+    "weight": 600,
+    "font": "sans",
+    "color": "#000148"
+  },
+  {
+    "id": "11",
+    "text": "Belief",
+    "box": [
+      1445,
+      643,
+      1554,
+      677
+    ],
+    "weight": 800,
+    "font": "sans",
+    "color": "#000445"
+  },
+  {
+    "id": "12",
+    "text": "The steak tastes bad.",
+    "box": [
+      1315,
+      716,
+      1686,
+      749
+    ],
+    "weight": 500,
+    "font": "sans",
+    "color": "#000146"
+  }
+]
